@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project: Prepzen</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Ovo&family=Poppins:wght@700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .font-poppins {
+            font-family: 'Poppins', sans-serif;
+        }
+        .tech-icon {
+            transition: transform 0.3s ease;
+        }
+        .tech-icon:hover {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800 antialiased">
+
+    <!-- Header -->
+    <header class="py-4 bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="text-xl font-bold font-poppins text-gray-900">
+                <a href="index.html">Aishwarya Hiremath</a>
+            </div>
+            <a href="index.html#projects" class="text-purple-600 font-semibold flex items-center space-x-1 hover:text-purple-800 transition-colors">
+                <i data-feather="arrow-left" class="w-4 h-4"></i>
+                <span>Back to Projects</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Project Content -->
+    <main class="py-16 md:py-24">
+        <div class="container mx-auto px-6 max-w-4xl">
+            
+            <!-- Project Hero -->
+            <div class="text-center">
+                <h1 class="text-4xl md:text-5xl font-poppins font-bold text-gray-900">VoxSketch - where voice meets vision</h1>
+                <p class="mt-4 text-lg md:text-xl text-gray-600">Building a forensic AI tool that generates suspect sketches from eyewitness voice descriptions</p>
+            </div>
+
+            <!-- Main Image -->
+            <img src="assets/voxsketch.png" alt="Project VoxSketch" class="w-full h-auto object-cover rounded-lg shadow-xl mt-12 md:mt-16">
+
+            <!-- Project Details -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mt-16">
+                <!-- Left Column (Details) -->
+                <div class="md:col-span-2 space-y-8">
+                    <div>
+                        <h2 class="text-2xl font-bold text-gray-900 mb-4">About this Project</h2>
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                           The system captures spoken inputs, uses speech-to-text conversion, extracts facial features using NLP for dynamically sketching in real-time.
+                        </p>
+                        <p class="text-gray-600 leading-relaxed">
+                           currently working on this project to enhance its capabilities and improve user experience.
+                    </div>
+
+                    <div>
+                        <h2 class="text-2xl font-bold text-gray-900 mb-4">Key Features</h2>
+                        <ul class="list-disc list-inside text-gray-600 space-y-2">
+                            <li> Based on spoken descriptions, creating sketch</li>
+                            <li> Enhance criminal investigations with accurate suspect identification</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Right Column (Tech Stack) -->
+                <div class="md:col-span-1">
+                    <div class="bg-gray-50 rounded-lg p-6 sticky top-28">
+                        <h3 class="text-xl font-bold text-gray-900 mb-6">Tech Stack</h3>
+                        <div class="flex flex-wrap gap-4">
+                            <span class="flex items-center space-x-2 bg-white p-2 rounded-md border border-gray-200">
+                                <img src="https://img.icons8.com/?size=100&id=13441&format=png&color=000000" alt="Python Logo" class="h-6 w-6"/>
+                                <span class="text-sm text-gray-600">Python</span>
+                            </span>
+                            <span class="flex items-center space-x-2 bg-white p-2 rounded-md border border-gray-200">
+                                <img src="https://img.icons8.com/?size=100&id=NfbyHexzVEDk&format=png&color=000000" alt="React Logo" class="h-6 w-6"/>
+                                <span class="text-sm text-gray-600">React</span>
+                            </span>
+                            <span class="flex items-center space-x-2 bg-white p-2 rounded-md border border-gray-200">
+                                <img src="https://img.icons8.com/?size=100&id=4PiNHtUJVbLs&format=png&color=000000" alt="tailwind css Logo" class="h-6 w-6"/>
+                                <span class="text-sm text-gray-600">Tailwind CSS</span>
+                            </span>
+                        </div>
+
+                       <div class="mt-8">
+                            <a href="#" class="w-full bg-black text-white font-semibold py-3 px-6 rounded-lg border border-gray-200 shadow-sm  transition duration-300 flex items-center justify-center space-x-2">
+                                <i data-feather="github" class="w-4 h-4"></i>
+                                <span>(currently working)</span>
+                            </a>
+                        </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="py-8 bg-gray-900 text-gray-300">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Navigation -->
+                <div>
+                    <h3 class="text-lg font-semibold text-white mb-4">Navigation</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html#home" class="hover:text-purple-400 transition-colors">Home</a></li>
+                        <li><a href="index.html#about" class="hover:text-purple-400 transition-colors">About</a></li>
+                        <li><a href="index.html#projects" class="hover:text-purple-400 transition-colors">Projects</a></li>
+                        <li><a href="index.html#contact" class="hover:text-purple-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <!-- About Me -->
+                <div>
+                    <h3 class="text-lg font-semibold text-white mb-4">About Me</h3>
+                    <p class="text-gray-400 text-sm">
+                        AI & ML enthusiast and passionate software engineer dedicated to building innovative solutions that leverage artificial intelligence to solve real-world problems.
+                </div>
+                <!-- Get in Touch -->
+                <div>
+                    <h3 class="text-lg font-semibold text-white mb-4">Get in Touch</h3>
+                    <a href="mailto:aishwaryahiremath204@gmail.com" class="hover:text-purple-400 transition-colors">aishwaryahiremath204@gmail.com</a>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="https://github.com/Aishwarya2624" class="text-gray-400 hover:text-purple-400 transition-colors">
+                            <i data-feather="github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/aishwaryahiremath2624/" class="text-gray-400 hover:text-purple-400 transition-colors">
+                            <i data-feather="linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-gray-700 my-8">
+            <div class="text-center text-gray-500 text-sm">
+                &copy; 2025 Aishwarya Hiremath. All rights reserved.
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        // Feather Icons
+        feather.replace();
+    </script>
+</body>
+</html>
